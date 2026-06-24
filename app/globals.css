@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1c1917;
+
+  /* Brand colors — swapped per-client by the deployment pipeline.
+     Each line below is matched by its REPLACE_COLOR marker, so keep
+     the marker comment intact even if you edit the hex value by hand. */
+  --color-primary: #b91c1c;      /* REPLACE_COLOR:primary - main brand color */
+  --color-primary-dark: #7f1d1d; /* REPLACE_COLOR:primaryDark - hover / dark accent */
+  --color-accent: #fef2f2;       /* REPLACE_COLOR:accent - light tinted background */
+  --color-secondary: #ffffff;    /* REPLACE_COLOR:secondary - secondary / white */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--color-primary);
+  --color-primary-dark: var(--color-primary-dark);
+  --color-accent: var(--color-accent);
+  --color-secondary: var(--color-secondary);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}

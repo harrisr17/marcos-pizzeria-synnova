@@ -7,9 +7,9 @@
   /* Brand colors — swapped per-client by the deployment pipeline.
      Each line below is matched by its REPLACE_COLOR marker, so keep
      the marker comment intact even if you edit the hex value by hand. */
-  --color-primary: #b91c1c;      /* REPLACE_COLOR:primary - main brand color */
-  --color-primary-dark: #7f1d1d; /* REPLACE_COLOR:primaryDark - hover / dark accent */
-  --color-accent: #fef2f2;       /* REPLACE_COLOR:accent - light tinted background */
+  --color-primary: #C41E3A;      /* REPLACE_COLOR:primary - main brand color */
+  --color-primary-dark: #8B4513; /* REPLACE_COLOR:primaryDark - hover / dark accent */
+  --color-accent: #FAFAF8;       /* REPLACE_COLOR:accent - light tinted background */
   --color-secondary: #ffffff;    /* REPLACE_COLOR:secondary - secondary / white */
 }
 
